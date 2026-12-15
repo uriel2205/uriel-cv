@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uriel Vargas Cruz</title>
+<meta name="claude:search" content="A personal web CV and portfolio page for a backend developer. Visitors read a summary, key figures, work history, projects and skills, and find contact links. It opens with a round portrait photo and looks like an illustrated poster on a warm stone background with a drawn electronic invoice and database, brick-red accents and bold grotesque type. Also known as an online resume or developer portfolio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mut:light-dark(#5b5550,#a59e96);--br:light-dark(#c8371e,#e5583c);--pan:light-dark(#ffffff,#221f1c);--line:light-dark(#cfcac3,#38332e);--dk:light-dark(#141210,#0e0c0b);--paper:light-dark(#ffffff,#f4f1ec)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:28px;max-width:20ch}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);background:none;color:var(--ink);font-size:16px;cursor:pointer;font-family:inherit}
+.btn.fill{background:var(--br);border-color:var(--br);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--br);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+nav .mk{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;font-size:15px;text-decoration:none;flex:none}
+nav .lk{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav .lk a{flex:none;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px;color:var(--mut)}
+nav .lk a:hover{color:var(--ink)}
+@media(max-width:560px){nav .lk a.opt{display:none}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mk" href="#top" aria-label="Back to top">UV</a>
+    <div class="lk">
+      <a href="#about" class="opt">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills" class="opt">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{padding-top:clamp(28px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.02em}
+.hero .me{display:block;width:112px;height:112px;border-radius:50%;object-fit:cover;border:4px solid var(--pan);box-shadow:0 10px 24px rgba(0,0,0,.18);margin-bottom:22px}
+.hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:600;margin:18px 0 14px;max-width:28ch}
+.hero .lead{color:var(--mut);max-width:52ch;margin:0 0 26px}
+.hero .loc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 26px;font-weight:600;font-size:15px}
+.hero .loc span{display:inline-flex;align-items:center;gap:7px}
+.hero .loc i{width:9px;height:9px;border-radius:50%;background:var(--br);display:inline-block}
+.hero .loc i.ok{background:#2f9e5b}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.art{width:100%;height:auto;display:block;max-height:560px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:520px;margin:0 auto}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <img class="me" src="data:image/jpeg;base64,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" alt="Portrait of Uriel Vargas Cruz" width="112" height="112">
+      <h1>Uriel Vargas Cruz</h1>
+      <p class="role">Backend developer building ERP, billing and e-invoicing systems in .NET and SQL Server.</p>
+      <p class="lead">I build software that handles money, where every amount and every tax has to add up. For nearly three years I've worked on an ERP used by more than 20 companies in the Dominican Republic, including its full DGII electronic invoicing integration.</p>
+      <p class="loc"><span><i></i>Santiago, Dominican Republic · UTC-4</span><span><i class="ok"></i>Open to remote and Santiago roles</span></p>
+      <div class="cta">
+        <a class="btn fill" href="#contact">Get in touch</a>
+        <a class="btn" href="https://www.linkedin.com/in/uriel-vargas-99a632195">LinkedIn</a>
+      </div>
+    </div>
+
+    <svg class="art" viewBox="0 0 560 520" role="img" aria-label="Illustration: a signed electronic invoice accepted by the DGII, in front of a SQL Server database">
+      <defs>
+        <linearGradient id="dbg" x1="0" x2="1"><stop offset="0" stop-color="#2b2724"/><stop offset="1" stop-color="#151311"/></linearGradient>
+        <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--paper)"/><stop offset="1" stop-color="#ece8e1"/></linearGradient>
+        <clipPath id="pc"><rect x="0" y="0" width="270" height="372" rx="10"/></clipPath>
+      </defs>
+      <!-- ground shadow -->
+      <ellipse cx="290" cy="482" rx="230" ry="20" fill="var(--ink)" opacity=".12"/>
+      <!-- database -->
+      <g transform="translate(330 120)">
+        <path d="M0 30 v270 a90 26 0 0 0 180 0 v-270z" fill="url(#dbg)"/>
+        <ellipse cx="90" cy="30" rx="90" ry="26" fill="#3a3531"/>
+        <ellipse cx="90" cy="30" rx="90" ry="26" fill="none" stroke="#57504a" stroke-width="2"/>
+        <path d="M0 120 a90 26 0 0 0 180 0" fill="none" stroke="#4a443e" stroke-width="3"/>
+        <path d="M0 210 a90 26 0 0 0 180 0" fill="none" stroke="#4a443e" stroke-width="3"/>
+        <circle cx="150" cy="158" r="5" fill="#2f9e5b"/><circle cx="150" cy="248" r="5" fill="#2f9e5b"/>
+        <text x="20" y="168" fill="#a59e96" font-size="15" font-weight="700">SQL Server</text>
+        <text x="20" y="258" fill="#a59e96" font-size="15" font-weight="700">Producción</text>
+        <path d="M168 40 v250" stroke="#000" stroke-opacity=".25" stroke-width="10"/>
+      </g>
+      <!-- invoice -->
+      <g transform="translate(60 70) rotate(-5 135 186)">
+        <rect x="10" y="14" width="270" height="372" rx="10" fill="var(--ink)" opacity=".16"/>
+        <g clip-path="url(#pc)">
+          <rect width="270" height="372" fill="url(#pg)"/>
+          <rect width="270" height="64" fill="var(--br)"/>
+          <text x="22" y="30" fill="#fff" font-size="19" font-weight="800">Factura de Crédito Fiscal</text>
+          <text x="22" y="51" fill="#fff" fill-opacity=".85" font-size="13" font-weight="600">e-CF · Tipo E31</text>
+          <g fill="#d9d4cc">
+            <rect x="22" y="86" width="120" height="9" rx="4"/><rect x="22" y="104" width="86" height="9" rx="4"/>
+            <rect x="178" y="86" width="70" height="9" rx="4"/><rect x="198" y="104" width="50" height="9" rx="4"/>
+          </g>
+          <line x1="22" x2="248" y1="132" y2="132" stroke="#d9d4cc" stroke-width="2"/>
+          <g id="rows"></g>
+          <line x1="22" x2="248" y1="252" y2="252" stroke="#d9d4cc" stroke-width="2"/>
+          <text x="22" y="276" fill="#6f6862" font-size="13" font-weight="600">ITBIS 18%</text>
+          <text x="248" y="276" fill="#6f6862" font-size="13" font-weight="600" text-anchor="end">1,836.00</text>
+          <text x="22" y="302" fill="#141210" font-size="17" font-weight="800">Total</text>
+          <text x="248" y="302" fill="#141210" font-size="17" font-weight="800" text-anchor="end">RD$ 12,036.00</text>
+          <g id="qr" transform="translate(22 318)"></g>
+          <text x="80" y="334" fill="#6f6862" font-size="11.5" font-weight="600">Código de seguridad</text>
+          <text x="80" y="350" fill="#141210" font-size="12.5" font-weight="700">Firmado digitalmente</text>
+        </g>
+        <rect width="270" height="372" rx="10" fill="none" stroke="#000" stroke-opacity=".08"/>
+      </g>
+      <!-- accepted stamp -->
+      <g transform="translate(318 392) rotate(8)">
+        <rect x="4" y="6" width="196" height="64" rx="32" fill="var(--ink)" opacity=".18"/>
+        <rect width="196" height="64" rx="32" fill="#2f9e5b"/>
+        <rect x="3" y="3" width="190" height="20" rx="10" fill="#fff" opacity=".14"/>
+        <circle cx="32" cy="32" r="18" fill="#fff"/>
+        <path d="M23 32 l6 7 l13 -14" fill="none" stroke="#2f9e5b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="60" y="30" fill="#fff" font-size="17" font-weight="800">Aceptado</text>
+        <text x="60" y="48" fill="#fff" fill-opacity=".9" font-size="13" font-weight="600">DGII · e-CF</text>
+      </g>
+      <!-- speed tag -->
+      <g transform="translate(400 54)">
+        <rect x="3" y="5" width="132" height="58" rx="12" fill="var(--ink)" opacity=".16"/>
+        <rect width="132" height="58" rx="12" fill="var(--pan)" stroke="var(--line)"/>
+        <text x="16" y="28" fill="var(--br)" font-size="22" font-weight="800">−80%</text>
+        <text x="16" y="46" fill="var(--mut)" font-size="12" font-weight="600">invoice save time</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.figs{background:var(--dk);color:#f2eee8}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.figs b{display:block;font-size:clamp(40px,5.5vw,64px);line-height:1;font-weight:800;color:#fff}
+.figs b em{font-style:normal;color:#ff6a4d}
+.figs span{display:block;margin-top:10px;color:#b9b1a8;max-width:22ch}
+@media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band figs" aria-label="Key figures">
+  <div class="wrap">
+    <div><b>20<em>+</em></b><span>companies running the ERP I develop and maintain</span></div>
+    <div><b>~3</b><span>years in production with .NET and SQL Server</span></div>
+    <div><b>80<em>%</em></b><span>faster invoice saving after fixing an N+1 query pattern</span></div>
+    <div><b>5</b><span>DGII e-CF document types implemented end to end</span></div>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px)}
+.about p{margin:0 0 16px;max-width:62ch}
+.about ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:12px}
+.about li{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.about li b{display:block}
+.about li span{color:var(--mut);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <h2>Reliable software for the money side of a business</h2>
+    <div>
+      <p>I'm a Computer Systems Engineer from UTESA working as a software developer at Racol Computers. Every day I work in C# and VB.NET inside a long-running .NET Framework ERP: billing, inventory and accounts receivable for more than 20 client companies.</p>
+      <p>My specialty is the Dominican Republic's electronic invoicing standard. I built the integration that generates the XML, signs it digitally, sends it to the DGII API and tracks its status. In that kind of work there's no room for a rounding error.</p>
+      <ul>
+        <li><b>I read existing code before I change it.</b><span>Most of my work is fixing and extending a production system without breaking what customers rely on.</span></li>
+        <li><b>I care about the database.</b><span>Backups, restores, permissions, migrations and slow queries are part of my job, not someone else's.</span></li>
+        <li><b>I keep learning.</b><span>Outside work I build with Go, PostgreSQL, React and Docker.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.exp{background:var(--pan);border-block:1px solid var(--line)}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(16px,4vw,48px);padding-block:28px;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .when{font-weight:700;color:var(--br)}
+.job .where{color:var(--mut);font-size:15px}
+.job h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:6px}
+.job .co{font-weight:600;color:var(--mut);margin-bottom:14px}
+.job ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:72ch}
+.job li::marker{color:var(--br)}
+.job ul.tags{display:flex;padding-left:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;background:var(--bg)}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div id="jobs"></div>
+  </div>
+</section>
+
+<style>
+.proj .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.card .k{font-size:14px;font-weight:700;color:var(--br);margin-bottom:8px}
+.card h3{font-size:26px;margin-bottom:12px}
+.card p{margin:0 0 4px;color:var(--mut)}
+.card .tags{margin-top:auto;padding-top:18px}
+.card.big{grid-column:span 2;background:var(--br);border-color:var(--br);color:#fff}
+.card.big .k,.card.big p{color:#fff}
+.card.big p{opacity:.92}
+.card.big .tags li{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.mods li{background:rgba(255,255,255,.16);border-radius:8px;padding:5px 10px;font-size:14px;font-weight:600}
+@media(max-width:900px){.proj .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:620px){.proj .grid{grid-template-columns:minmax(0,1fr)}.card.big{grid-column:auto}}
+</style>
+<section class="band proj" id="projects">
+  <div class="wrap">
+    <h2>Projects I build on my own time</h2>
+    <div class="grid">
+      <article class="card big">
+        <div class="k">Personal project · in progress</div>
+        <h3>Kinston ERP</h3>
+        <p>A complete ERP for small businesses, with its own DGII e-CF integration. Invoices are signed offline through a small local server in each store, so a shop keeps selling when the internet goes down. It's deployed with Docker on a VPS.</p>
+        <ul class="mods"><li>Point of sale</li><li>Inventory</li><li>Receivables</li><li>Payables</li><li>Accounting</li><li>Bank reconciliation</li><li>Payroll</li></ul>
+        <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li></ul>
+      </article>
+      <article class="card">
+        <div class="k">Personal project</div>
+        <h3>EVENS</h3>
+        <p>A web platform for managing buy and sell orders. Its interface is fully dynamic but uses no JavaScript framework. I found and fixed an IDOR vulnerability by checking authorization on every resource.</p>
+        <ul class="tags"><li>Go</li><li>chi</li><li>templ</li><li>HTMX</li></ul>
+      </article>
+      <article class="card">
+        <div class="k">Collaborator</div>
+        <h3>API-ECF</h3>
+        <p>An electronic invoicing API built in Laravel. I contribute to it and evaluated migrating it to Go.</p>
+        <ul class="tags"><li>PHP</li><li>Laravel</li><li>e-CF</li></ul>
+      </article>
+      <article class="card">
+        <div class="k">At Racol Computers</div>
+        <h3>Spring Boot service</h3>
+        <p>A Java service that connects to the company's ERP.</p>
+        <ul class="tags"><li>Java</li><li>Spring Boot</li></ul>
+      </article>
+      <article class="card">
+        <div class="k">At Racol Computers</div>
+        <h3>Read-only data view</h3>
+        <p>A SQL Server view and access model that let a client's external development team use catalog and inventory data safely.</p>
+        <ul class="tags"><li>SQL Server</li><li>Security</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{background:var(--dk);color:#f2eee8}
+.skills h2{color:#fff}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk div{border:1px solid #3a3531;border-radius:18px;padding:22px}
+.sk h3{font-size:20px;margin-bottom:4px;color:#fff}
+.sk p{margin:0 0 14px;color:#b9b1a8;font-size:15px}
+.sk ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.sk li{background:#2a2622;border-radius:999px;padding:6px 13px;font-weight:600;font-size:15px}
+.sk div:first-child li{background:#ff6a4d;color:#1a0d09}
+.lang{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:36px;padding-top:28px;border-top:1px solid #3a3531}
+.lang b{display:block;font-size:20px;color:#fff}
+.lang span{color:#b9b1a8}
+@media(max-width:860px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="sk">
+      <div><h3>Every day at work</h3><p>What I use daily in production.</p><ul><li>C#</li><li>VB.NET</li><li>SQL Server</li><li>T-SQL</li><li>.NET Framework</li><li>Crystal Reports</li><li>Windows Server</li><li>Subversion</li></ul></div>
+      <div><h3>Also at work</h3><p>Used on real client work.</p><ul><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>XML and JSON</li><li>Digital signatures</li><li>Excel reports</li></ul></div>
+      <div><h3>In my own projects</h3><p>Where I'm growing.</p><ul><li>Go</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li><li>HTMX</li><li>Laravel</li><li>Git and GitHub</li></ul></div>
+    </div>
+    <div class="lang">
+      <div><b>Spanish</b><span>Native</span></div>
+      <div><b>English</b><span>Intermediate (B1), improving every day</span></div>
+      <div><b>B.S. Computer Systems Engineering</b><span>Universidad Tecnológica de Santiago (UTESA) · 2018 – 2024</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--br);color:#fff}
+.contact h2{color:#fff;max-width:18ch}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact p{margin:0;max-width:46ch;font-size:18px}
+.rows{display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;background:rgba(0,0,0,.16);border-radius:16px;padding:14px 18px}
+.row small{display:block;opacity:.8;font-size:14px}
+.row strong{font-size:18px;overflow-wrap:anywhere}
+.row .btn{border-color:#fff;color:#fff;min-height:44px;padding:0 16px;font-size:15px}
+.row .btn:focus-visible{outline-color:#fff}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's build something that adds up</h2>
+      <p>I'm open to backend, .NET, SQL Server and ERP roles, remote or in Santiago. The fastest way to reach me is by email or LinkedIn.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><div><small>Email</small><strong>urielvc22@gmail.com</strong></div><button class="btn" type="button" id="cpEmail" data-v="urielvc22@gmail.com">Copy</button></div>
+      <div class="row"><div><small>LinkedIn</small><strong>uriel-vargas-99a632195</strong></div><a class="btn" href="https://www.linkedin.com/in/uriel-vargas-99a632195">Open</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--dk);color:#b9b1a8;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{color:#f2eee8;text-decoration:none;font-weight:600}
+</style>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap"><span>Uriel Vargas Cruz · Villa Bisonó, Santiago, Dominican Republic</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script>
+{
+  const jobs=[
+    {when:"Mar 2024 – Present",where:"Santiago, Dominican Republic",title:"Software Developer",co:"Racol Computers",
+     pts:["Develop and maintain a .NET Framework ERP (C#, VB.NET and SQL Server) for billing, inventory and accounts receivable, used by 20+ client companies.",
+          "Implemented DGII electronic invoicing (e-CF) end to end: XML generation, digital signing, API submission and status tracking for types E31, E32, E34, E44 and E46.",
+          "Cut invoice save time by about 80% by finding and removing an N+1 query pattern.",
+          "Fixed e-invoice rejections caused by ITBIS rounding differences and XML serialization errors.",
+          "Administer production SQL Server: backups and restores, roles and permissions, scheduled jobs, installs, upgrades and server migrations.",
+          "Migrate client systems to e-invoicing and deploy new releases directly with customers."],
+     tags:["C#","VB.NET","SQL Server","Crystal Reports","Java","Spring Boot","Windows Server"]},
+    {when:"Jun – Sep 2023",where:"Internship",title:"Technical Support & Development Intern",co:"GenXC Group",
+     pts:["Built C# Windows Forms desktop tools to automate AutoCAD workflows.","Supported users and maintained company equipment."],
+     tags:["C#","Windows Forms","AutoCAD"]}
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("jobs").innerHTML=jobs.map(j=>`<div class="job"><div><div class="when">${esc(j.when)}</div><div class="where">${esc(j.where)}</div></div><div><h3>${esc(j.title)}</h3><div class="co">${esc(j.co)}</div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul><ul class="tags">${j.tags.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div></div>`).join("");
+
+  const rows=[["Mantenimiento","4,500.00"],["Licencia ERP","3,900.00"],["Instalación","1,800.00"]];
+  const ns="http://www.w3.org/2000/svg";
+  const rg=document.getElementById("rows");
+  rows.forEach((r,i)=>{
+    const y=158+i*30;
+    const a=document.createElementNS(ns,"text");a.setAttribute("x","22");a.setAttribute("y",y);a.setAttribute("font-size","13");a.setAttribute("fill","#3d3833");a.setAttribute("font-weight","600");a.textContent=r[0];
+    const b=document.createElementNS(ns,"text");b.setAttribute("x","248");b.setAttribute("y",y);b.setAttribute("font-size","13");b.setAttribute("fill","#3d3833");b.setAttribute("font-weight","600");b.setAttribute("text-anchor","end");b.textContent=r[1];
+    rg.append(a,b);
+  });
+  const qr=document.getElementById("qr");
+  let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+  for(let y=0;y<9;y++)for(let x=0;x<9;x++){
+    const corner=(x<3&&y<3)||(x>5&&y<3)||(x<3&&y>5);
+    const on=corner||rnd()>.5;
+    if(!on)continue;
+    const r=document.createElementNS(ns,"rect");r.setAttribute("x",x*4.6);r.setAttribute("y",y*4.6);r.setAttribute("width","4.6");r.setAttribute("height","4.6");r.setAttribute("fill","#141210");qr.append(r);
+  }
+  for(const id of ["cpEmail"]){
+    const b=document.getElementById(id);
+    b.addEventListener("click",async()=>{
+      try{await navigator.clipboard.writeText(b.dataset.v);b.textContent="Copied";}
+      catch(e){b.textContent="Select the text to copy";}
+      setTimeout(()=>{b.textContent="Copy"},1800);
+    });
+  }
+}
+</script>
+</body>
+</html>
